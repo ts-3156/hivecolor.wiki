@@ -8,4 +8,5 @@ be cap production deploy
 
 ```sh
 sudo certbot-auto certonly --webroot -w /var/www/hivecolor/current/public -d hivecolor.com --email [email] --debug
+sudo service nginx restart
 ```
